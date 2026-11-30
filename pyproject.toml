@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bip39-mnemonic-validation-claim-audit"
+version = "0.1.0"
+description = "Offline audit of documented recovery phrase claims"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+
+[project.scripts]
+bip39-mnemonic-validation-claim-audit = "bip39_mnemonic_validation_claim_audit.audit:main"
